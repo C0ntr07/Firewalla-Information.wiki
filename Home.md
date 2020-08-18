@@ -5,7 +5,7 @@ You have been warned.
 On the other hand, if you want to sup it up ... let's go and invalidate the warranty.
 
 Topics
-* Conducting a Speedtest
+* [Conducting a Speedtest](https://github.com/C0ntr07/Firewalla-Information/wiki/Conducting-a-Speedtest)
 * Setup Dynamic DNS (DDNS)
 * Base Hardware Jetway Computer JBC430U941
 * Increase Base Memory
