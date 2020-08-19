@@ -20,3 +20,5 @@ pi@firewalla:~$ sudo cat ./.firewalla/.sshpasswd
 }
 pi@firewalla:~$
 ```
+
+How to use regex is out of scope of this article.
