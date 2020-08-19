@@ -1,41 +1,46 @@
 
 Purchase a 8GB SO-DIMM card. There is a wide range of quality and many counterfeits out there.  This is the one that should be purchased. It came out with the best performance rating in our engineering lab's comparison test.
+![](https://help.firewalla.com/hc/user_images/PIY7htkahsSJwI8CXcEi5A.png)
 
 Remove the four screws on the bottom of the Firewalla. Put them someplace safe so you don’t lose them.
 
+![](https://help.firewalla.com/hc/user_images/Kr8pokn-JXxh-7ux4q-TaQ.png)
+
+![](https://help.firewalla.com/hc/user_images/53afoiZ8Mp9MUu3Kjgv9EQ.png)
+
 GENTLY apply outward pressure on the clips holding the SODIMM in place.
 
-
+https://help.firewalla.com/hc/user_images/-uvOk4r7NUeJTzSaIOKxPQ.png
 
 As you apply outward pressure to the clips the SO-DIMM should pop up. Note the angle of the card. This is the same angle that you will insert the new card.
 
-
+![](https://help.firewalla.com/hc/user_images/cS3gMrAl5y-B9Nd-cBPnCg.png)
 
 Remove the SO-DIMM in the same direction as the angle of the memory card.
 
-
+![](https://help.firewalla.com/hc/user_images/byIm4yBIG1EMmbLrhPnvNA.png)
 
 Take the new SO-DIMM and insert it at a 30 degree angle. This is the same angle as when the old card popped up.
 
-
+https://help.firewalla.com/hc/user_images/9ehTRaYREhuHebRAADnGZQ.png
 
 Firmly press the SO-DIMM into the slot.
 
-
+https://help.firewalla.com/hc/user_images/XVLoa-ySgjBBWY6NZudANw.png
 
 Gently, but firmly, press the top of the SO-DIMM toward the main circuit board. There should be a click or two as the two clips lock the SO-DIMM in place. These are the same two clips that you moved outward to take out the original card.
 
-
+![](https://help.firewalla.com/hc/user_images/XtwGdNyeBjzv4fE8vkH7tg.png)
 
 Now you have a Firewalla Gold with 8GB of memory. So far this appears to completely negate the use of swap files thereby apparently improving performance.
 
-
+![](https://help.firewalla.com/hc/user_images/SMov_VQrY-7RPkYwSK9ncw.png)
 
 Replace the cover and the four screws. Reconnect all the network cables and then the power cord.
 
 And there you have it, 8GB, the largest SO-DIMM the Firewalla can accept.
 
-
+![](https://help.firewalla.com/hc/user_images/0SbRDNPuxQmio4sH75itrA.png)
 
 ### After
 ```
