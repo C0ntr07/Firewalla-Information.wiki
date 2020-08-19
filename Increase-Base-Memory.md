@@ -1,15 +1,17 @@
-
+### Purchase a new 8GB SO-DIMM
 Purchase a 8GB SO-DIMM card. There is a wide range of quality and many counterfeits out there.  [This](https://amzn.to/318ALST) is the one that should be purchased. It came out with the best performance rating in our engineering lab's comparison test.
 ![](https://help.firewalla.com/hc/user_images/PIY7htkahsSJwI8CXcEi5A.png)
 
 [https://amzn.to/318ALST](https://amzn.to/318ALST)
 
+### Open the Firewalla Gold
 Remove the four screws on the bottom of the Firewalla. Put them someplace safe so you don’t lose them.
 
 ![](https://help.firewalla.com/hc/user_images/Kr8pokn-JXxh-7ux4q-TaQ.png)
 
 ![](https://help.firewalla.com/hc/user_images/53afoiZ8Mp9MUu3Kjgv9EQ.png)
 
+### Remove the old SO-DIMM
 GENTLY apply outward pressure on the clips holding the SODIMM in place.
 
 https://help.firewalla.com/hc/user_images/-uvOk4r7NUeJTzSaIOKxPQ.png
@@ -22,6 +24,7 @@ Remove the SO-DIMM in the same direction as the angle of the memory card.
 
 ![](https://help.firewalla.com/hc/user_images/byIm4yBIG1EMmbLrhPnvNA.png)
 
+### Insert the new SO-DIMM
 Take the new SO-DIMM and insert it at a 30 degree angle. This is the same angle as when the old card popped up.
 
 https://help.firewalla.com/hc/user_images/9ehTRaYREhuHebRAADnGZQ.png
@@ -38,6 +41,7 @@ Now you have a Firewalla Gold with 8GB of memory. So far this appears to complet
 
 ![](https://help.firewalla.com/hc/user_images/SMov_VQrY-7RPkYwSK9ncw.png)
 
+### Replace the bottom cover
 Replace the cover and the four screws. Reconnect all the network cables and then the power cord.
 
 And there you have it, 8GB, the largest SO-DIMM the Firewalla can accept.
