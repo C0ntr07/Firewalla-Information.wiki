@@ -1,6 +1,8 @@
 
-Purchase a 8GB SO-DIMM card. There is a wide range of quality and many counterfeits out there.  This is the one that should be purchased. It came out with the best performance rating in our engineering lab's comparison test.
+Purchase a 8GB SO-DIMM card. There is a wide range of quality and many counterfeits out there.  [This](https://amzn.to/318ALST) is the one that should be purchased. It came out with the best performance rating in our engineering lab's comparison test.
 ![](https://help.firewalla.com/hc/user_images/PIY7htkahsSJwI8CXcEi5A.png)
+
+[https://amzn.to/318ALST](https://amzn.to/318ALST)
 
 Remove the four screws on the bottom of the Firewalla. Put them someplace safe so you don’t lose them.
 
