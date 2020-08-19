@@ -14,7 +14,7 @@ Remove the four screws on the bottom of the Firewalla. Put them someplace safe s
 ### Remove the old SO-DIMM
 GENTLY apply outward pressure on the clips holding the SODIMM in place.
 
-https://help.firewalla.com/hc/user_images/-uvOk4r7NUeJTzSaIOKxPQ.png
+![](https://help.firewalla.com/hc/user_images/-uvOk4r7NUeJTzSaIOKxPQ.png)
 
 As you apply outward pressure to the clips the SO-DIMM should pop up. Note the angle of the card. This is the same angle that you will insert the new card.
 
@@ -27,11 +27,11 @@ Remove the SO-DIMM in the same direction as the angle of the memory card.
 ### Insert the new SO-DIMM
 Take the new SO-DIMM and insert it at a 30 degree angle. This is the same angle as when the old card popped up.
 
-https://help.firewalla.com/hc/user_images/9ehTRaYREhuHebRAADnGZQ.png
+![](https://help.firewalla.com/hc/user_images/9ehTRaYREhuHebRAADnGZQ.png)
 
 Firmly press the SO-DIMM into the slot.
 
-https://help.firewalla.com/hc/user_images/XVLoa-ySgjBBWY6NZudANw.png
+![](https://help.firewalla.com/hc/user_images/XVLoa-ySgjBBWY6NZudANw.png)
 
 Gently, but firmly, press the top of the SO-DIMM toward the main circuit board. There should be a click or two as the two clips lock the SO-DIMM in place. These are the same two clips that you moved outward to take out the original card.
 
