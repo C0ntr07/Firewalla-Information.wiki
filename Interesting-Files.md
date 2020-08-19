@@ -6,4 +6,8 @@
 `
 /home/pi/firewalla/scripts/sbin/setup_zram.sh
 `
+### Location of the ssh password
+`
+./.firewalla/.sshpasswd
+`
 
