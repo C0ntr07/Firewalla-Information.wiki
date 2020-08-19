@@ -1,6 +1,6 @@
 ### Install Firewalla Gold on a native Ubuntu OS image
 `
-~/firewalla/scripts/install.sh
+/home/pi/firewalla/scripts/install.sh
 `
 ### Setup Swap Files
 `
