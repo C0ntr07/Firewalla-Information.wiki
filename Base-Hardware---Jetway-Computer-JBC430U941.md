@@ -17,9 +17,9 @@ Memory
 * 1333MHz memory will run at 1066MHz
 * 1066MHz memory not supported
 
-* Graphics	Intel HD Graphics 400
+* Graphics.     Intel HD Graphics 400
 * LAN	        4 x Intel I211-AT PCI-E Gigabit LAN
-* Audio	        Intel Display Audio (via HDMI)
+* Audio.        Intel Display Audio (via HDMI)
 * Storage	        1 x 32GB eMMC
                 1 x M.2 SATA 2242
 * WiFi / Mini-PCIE / SIM	1 x Full size Mini-* PCI Express Slot (USB bus only)
