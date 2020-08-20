@@ -24,10 +24,16 @@ Memory
 * Graphics      Intel HD Graphics 400
 * LAN	        4 x Intel I211-AT PCI-E Gigabit LAN
 * Audio         Intel Display Audio (via HDMI)
-* Storage	        1 x 32GB eMMC
-                1 x M.2 SATA 2242
-* WiFi / Mini-PCIE / SIM	1 x Full size Mini-* PCI Express Slot (USB bus only)
-1 x SIM Card Socket
+
+Storage	        
+* 1 x 32GB eMMC
+* 1 x M.2 SATA 2242
+
+
+WiFi / Mini-PCIE / SIM	
+* 1 x Full size Mini-* PCI Express Slot (USB bus only)
+* 1 x SIM Card Socket
+
 * TPM	        Intel fTPM 2.0 (PTT) 
 Trusted Computing Firmware
 * 5/11/2020 Removed Onboard TPM IC v2.0
