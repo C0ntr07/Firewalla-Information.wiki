@@ -1,3 +1,5 @@
+## This does not work. It appears that the "password" is the display of the password that appears to be derived from the "timestamp".
+
 ### Manually Setting the SSH Password
 You can foolishly change the random password to anything you want. The password can be changed in the file `./.firewalla/.sshpasswd`. The file can be edited manually, or it can be change from the cli or in a script with `sed`.
 
