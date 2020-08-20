@@ -10,4 +10,5 @@
 `
 ./.firewalla/.sshpasswd
 `
-
+### Contains the code to change the ssh password
+`./firewalla/net2/SysManager.js`
