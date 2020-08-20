@@ -8,18 +8,22 @@ http://www.jetwaycomputer.com/JBC430U941.html
 * Part Number	HBJC430U941-316B
 ### Motherboard Specification
 * CPU	Fanless Intel® Celeron N3160 SoC, 1.60GHz – 2.24GHz Burst, Quad-Core, 6W TDP, with AES-NI support
+
 Memory	
+
 * 1 x 204-pin SODIMM DDR3L-1600 Dual Channel 
 * 1.35V required 
 * Up to 8 GB
+
 
 * 1600MHz memory will run at 1600MHz
 * 1333MHz memory will run at 1066MHz
 * 1066MHz memory not supported
 
-* Graphics.     Intel HD Graphics 400
+
+* Graphics      Intel HD Graphics 400
 * LAN	        4 x Intel I211-AT PCI-E Gigabit LAN
-* Audio.        Intel Display Audio (via HDMI)
+* Audio         Intel Display Audio (via HDMI)
 * Storage	        1 x 32GB eMMC
                 1 x M.2 SATA 2242
 * WiFi / Mini-PCIE / SIM	1 x Full size Mini-* PCI Express Slot (USB bus only)
@@ -29,6 +33,7 @@ Trusted Computing Firmware
 * 5/11/2020 Removed Onboard TPM IC v2.0
 
 Chassis Specification
+
 Product size	129 * 109.4 * 34 mm
 
 Material	Lightweight aluminum alloy with extruded aluminum IO panel
