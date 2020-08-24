@@ -1,5 +1,5 @@
 ## Base Hardware
-The Firewalla Gold is based on the Jetway Computer Model Number: JBC430U941 / Part Number: HBJC430U941-316B.
+The Firewalla Gold is based on the [Jetway](https://www.amazon.com/Jetway-HBJC430U941-316B-Celeron-Fanless-Firewall/dp/B07WSJFBZ4/ref=sr_1_39?dchild=1&keywords=Jetway+JBC430U941&qid=1598228729&sr=8-39)Computer Model Number: JBC430U941 / Part Number: HBJC430U941-316B.
 http://www.jetwaycomputer.com/JBC430U941.html
 ![](http://www.jetwaycomputer.com/p_img/jbc430u941/jbc430u941.jpg)
 
