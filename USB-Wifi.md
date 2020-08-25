@@ -1,6 +1,7 @@
 Being 2020 I was surprised that the Firewalla Gold doesn't come with wireless capability to make is a wireless access point. I wanted to see how easy it is to add that function.
 
 A free USB port in the front, a little bit of Linux magic and et viola. A Firewalla Gold Wireless Access Point.
+
 ![](https://help.firewalla.com/hc/user_images/a724QWxQIXb8h8BKEj7LaQ.png)
 
 ![](https://help.firewalla.com/hc/user_images/KRtYeZggI_ws8aJko9Z9wQ.png)
