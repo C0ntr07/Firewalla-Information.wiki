@@ -11,7 +11,7 @@ Once installed, the configuration wizard will automatically start. The configura
 This is an example of configuring ddclient from the cli.
 
 `
-sudo ddclient -daemon=86400 -protocol=dyndns2 -user=web -web=checkpi.dyndns.com, web-skip='IP Address' -server=members.dyndns.org -login=LOGINUSERNAME -password='LOGINPASSWORD' -proxy=URLPROXYTOBEUPDATED`
+sudo ddclient -daemon=86400 -protocol=dyndns2 -use=web -web=checkpi.dyndns.com, web-skip='IP Address' -server=members.dyndns.org -login=LOGINUSERNAME -password='LOGINPASSWORD' -proxy=URLPROXYTOBEUPDATED`
 
 A couple of notes on the command. Most of these options will have to be tailored to your need. This example is from updating a DDNS on dyn.com. The daemon is the number of seconds between refreshes. 86400 is the number of seconds in a day making a once-a-day update of the IP address.
 
