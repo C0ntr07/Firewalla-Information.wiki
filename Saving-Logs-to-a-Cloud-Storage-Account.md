@@ -126,5 +126,44 @@ Y
 You are done
 q
 
+## Copying to the Cloud
 
+pi@firewalla:~$ sudo rclone copy ~/logs googledrive:/Firewalla_Logs/
+
+Use the rclone ls command to list the remote directory showing the copy was successful.
+
+pi@firewalla:~$ sudo rclone ls googledrive:/
+    63352 Firewalla_Logs/FireMain20.log
+   959501 Firewalla_Logs/FireMon4.log
+  9103100 Firewalla_Logs/Trace.log
+    95493 Firewalla_Logs/FireApi2.log
+  1000106 Firewalla_Logs/FireMain19.log
+  1000083 Firewalla_Logs/FireMain18.log
+  1000048 Firewalla_Logs/FireMon3.log
+  1000018 Firewalla_Logs/FireMon2.log
+  1000018 Firewalla_Logs/FireApi1.log
+   645042 Firewalla_Logs/FireKick.log
+   327994 Firewalla_Logs/FireRouter1.log
+    21353 Firewalla_Logs/node.log
+    18528 Firewalla_Logs/FireMain81.log
+   880905 Firewalla_Logs/FireMon22.log
+  1002506 Firewalla_Logs/FireMain80.log
+  1000544 Firewalla_Logs/FireMain79.log
+  1000041 Firewalla_Logs/FireMon21.log
+  1000010 Firewalla_Logs/FireMon20.log
+  1000693 Firewalla_Logs/FireApi.log
+   874247 Firewalla_Logs/FireApi74.log
+    66705 Firewalla_Logs/Trace4.log
+   312629 Firewalla_Logs/FireMain132.log
+   436376 Firewalla_Logs/FireMon33.log
+  1001670 Firewalla_Logs/FireMain131.log
+  1000061 Firewalla_Logs/FireMain130.log
+  1000046 Firewalla_Logs/FireMon32.log
+  1000013 Firewalla_Logs/FireMon31.log
+ 10000121 Firewalla_Logs/Trace3.log
+  1000032 Firewalla_Logs/FireApi73.log
+  1000727 Firewalla_Logs/FireApi72.log
+ 10000025 Firewalla_Logs/Trace2.log
+  1000039 Firewalla_Logs/FireRouter.log
+pi@firewalla:~$
 
