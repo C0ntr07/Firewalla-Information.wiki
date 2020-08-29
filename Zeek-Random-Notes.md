@@ -90,7 +90,7 @@ worker-2     worker  localhost        running   13500  4      29 Aug 14:35:54
 [ZeekControl] >
 ```
 
-## Logs
+## [Logs](https://docs.zeek.org/en/current/script-reference/log-files.html)
 
 Logs are maintained in the `/bspool/logger` directory.
 
