@@ -36,7 +36,7 @@ Type "help" for help.
 [ZeekControl] >
 ```
 
-###status
+### status
 
 What zeek components are running.
 
