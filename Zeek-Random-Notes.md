@@ -180,3 +180,16 @@ syslog.log			Syslog messages					Syslog::Info
 tunnel.log			Tunneling protocol events			Tunnel::Info
 ```
 
+## zeek-cut
+
+Use head to see the fields in the log file.
+
+```
+pi@firewalla:/usr/local/zeek/bin$ head -n 1 /bspool/logger/conn.log
+{"ts":1598742712.217716,"uid":"CWb5H11Ve47ebi0QK4","id.orig_h":"192.168.1.199","id.orig_p":57788,"id.resp_h":"8.8.8.8","id.resp_p":53,"proto":"udp","service":"dns","duration":0.1626579761505127,"orig_bytes":36,"resp_bytes":153,"conn_state":"SF","local_orig":true,"local_resp":false,"missed_bytes":0,"history":"Dd","orig_pkts":1,"orig_ip_bytes":64,"resp_pkts":1,"resp_ip_bytes":181,"orig_l2_addr":"80:b0:3d:53:b4:bf","resp_l2_addr":"20:6d:31:01:1a:04"}
+pi@firewalla:/usr/local/zeek/bin$
+```
+
+Generally, the zeek-cut utility is typically coupled with cat using the pipe | command.
+
+`cat /bspool/logger/conn.log | ./zeek-cut ts id.orig_h proto`
