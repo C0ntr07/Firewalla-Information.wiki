@@ -141,8 +141,8 @@ drwxrwxrwt 9 root root    220 Aug 29 17:35 ..
 ```
 
 ```
-**Log File			Description					Field Descriptions**
-conn.log			TCP/UDP/ICMP connections			[Conn::Info](https://docs.zeek.org/en/current/scripts/base/protocols/conn/main.zeek.html#type-Conn::Info)
+Log File			Description					Field Descriptions
+conn.log			TCP/UDP/ICMP connections			Conn::Info
 dce_rpc.log			Distributed Computing Environment/RPC		DCE_RPC::Info
 dhcp.log			DHCP leases					DHCP::Info
 dnp3.log			DNP3 requests and replies			DNP3::Info
