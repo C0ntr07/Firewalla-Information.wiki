@@ -182,6 +182,8 @@ tunnel.log			Tunneling protocol events			Tunnel::Info
 
 ## zeek-cut
 
+zeek-cut is a flexible tool that can be called to format Zeek log files depending on needs. The zeek-cut utility can be utilized with more advanced commands to further increase customization.
+
 Use head to see the fields in the log file.
 
 ```
