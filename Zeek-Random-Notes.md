@@ -200,7 +200,7 @@ Generally, the zeek-cut utility is typically coupled with cat using the pipe | c
 
 ## [jq to parse JSON zeek logs](https://www.sans.org/blog/parsing-zeek-json-logs-with-jq/)
 
-### jq sample user
+### jq sample uses
 ```
 cat /bspool/logger/conn.log | head -n 10 | jq '.duration'
 ```
@@ -215,4 +215,16 @@ In order to reference JSON object fields that include a ".", in order the famili
 
 ```
 cat /bspool/logger/conn.log | head -n 10 | jq -j '.duration, ", ", .proto, ", ", .["id.orig_h"], ":", .["id.orig_p"], ", ", .["id.resp_h"], ":", .["id.resp_p"], "\n"'
+```
+
+The JQ select function performs a Boolean operation on an identified field, returning the record if the operation returns true. For example, this selects all of the records where the number of response bytes (resp_bytes) is greater or less then the specified value.
+
+```
+cat /bspool/logger/conn.log | jq 'select(.resp_bytes > 300000)'
+```
+
+The Boolean expression accepts and and or modifiers to add additional query elements. This example adds to the prior command and limits the results to TCP streams.
+
+```
+cat /bspool/logging/conn.log | jq 'select(.resp_bytes > 100000 and .proto == "tcp")'
 ```
