@@ -201,5 +201,13 @@ Generally, the zeek-cut utility is typically coupled with cat using the pipe | c
 ## [jq to parse JSON zeek logs](https://www.sans.org/blog/parsing-zeek-json-logs-with-jq/)
 
 ### jq sample user
-pi@firewalla:/usr/local/zeek/bin$ cat /bspool/logger/conn.log | head -n 10 | jq '.duration'
-pi@firewalla:/usr/local/zeek/bin$ cat /bspool/logger/conn.log | head -n 10 | jq -j '.duration, ", ", .proto, "\n"'
+```
+cat /bspool/logger/conn.log | head -n 10 | jq '.duration'
+cat /bspool/logger/conn.log | head -n 10 | jq -j '.duration, ", ", .proto, "\n"'
+```
+
+In order to reference JSON object fields that include a ., we have to use the familiar leading-dot syntax, followed by square brackets and quotation marks. (For example, accessing id.orig_h shown above is denoted as .["id.orig_h"].
+
+```
+cat /bspool/logger/conn.log | head -n 10 | jq -j '.duration, ", ", .proto, ", ", .["id.orig_h"], ":", .["id.orig_p"], ", ", .["id.resp_h"], ":", .["id.resp_p"], "\n"'
+```
