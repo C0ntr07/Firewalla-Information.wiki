@@ -203,6 +203,11 @@ Generally, the zeek-cut utility is typically coupled with cat using the pipe | c
 ### jq sample user
 ```
 cat /bspool/logger/conn.log | head -n 10 | jq '.duration'
+```
+
+The -j argument to jq causes the output to be joined together without adding a newline. This example also adds a delimiter of ", " and a newline at the end of the query.
+
+```
 cat /bspool/logger/conn.log | head -n 10 | jq -j '.duration, ", ", .proto, "\n"'
 ```
 
