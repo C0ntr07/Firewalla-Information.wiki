@@ -197,3 +197,9 @@ pi@firewalla:/usr/local/zeek/bin$
 Generally, the zeek-cut utility is typically coupled with cat using the pipe | command.
 
 `cat /bspool/logger/conn.log | ./zeek-cut ts id.orig_h proto`
+
+## [jq to parse JSON zeek logs](https://www.sans.org/blog/parsing-zeek-json-logs-with-jq/)
+
+### jq sample user
+pi@firewalla:/usr/local/zeek/bin$ cat /bspool/logger/conn.log | head -n 10 | jq '.duration'
+pi@firewalla:/usr/local/zeek/bin$ cat /bspool/logger/conn.log | head -n 10 | jq -j '.duration, ", ", .proto, "\n"'
