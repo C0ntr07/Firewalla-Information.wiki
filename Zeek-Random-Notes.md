@@ -211,7 +211,7 @@ The -j argument to jq causes the output to be joined together without adding a n
 cat /bspool/logger/conn.log | head -n 10 | jq -j '.duration, ", ", .proto, "\n"'
 ```
 
-In order to reference JSON object fields that include a ., we have to use the familiar leading-dot syntax, followed by square brackets and quotation marks. (For example, accessing id.orig_h shown above is denoted as .["id.orig_h"].
+In order to reference JSON object fields that include a ".", in order the familiar leading-dot syntax, use square brackets and quotation marks. (For example, accessing id.orig_h shown above is denoted as .["id.orig_h"].
 
 ```
 cat /bspool/logger/conn.log | head -n 10 | jq -j '.duration, ", ", .proto, ", ", .["id.orig_h"], ":", .["id.orig_p"], ", ", .["id.resp_h"], ":", .["id.resp_p"], "\n"'
