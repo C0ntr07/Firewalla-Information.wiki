@@ -226,5 +226,5 @@ cat /bspool/logger/conn.log | jq 'select(.resp_bytes > 300000)'
 The Boolean expression accepts and and or modifiers to add additional query elements. This example adds to the prior command and limits the results to TCP streams.
 
 ```
-cat /bspool/logging/conn.log | jq 'select(.resp_bytes > 100000 and .proto == "tcp")'
+cat /bspool/logger/conn.log | jq 'select(.resp_bytes > 100000 and .proto == "tcp")'
 ```
