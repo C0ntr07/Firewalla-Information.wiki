@@ -1,3 +1,5 @@
+# This is not needed as Speedtest is already set as a symbolic. 
+
 ## Conducting a Speedtest
 Sometimes a speed test is needed to be performed as close to the ISP modem/router as possible.
 
