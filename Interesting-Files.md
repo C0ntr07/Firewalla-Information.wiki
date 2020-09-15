@@ -36,7 +36,18 @@
 ```
 
 
-Redis
+## Redis
+
+A good reference sheet can be found [here](http://lzone.de/cheat-sheet/Redis) and [here.](https://gist.github.com/C0ntr07/cd679143ebd63de397c23b7407190702)
 
 List all keys
-redis-cli KEYS '*' | cut -d ':' -f 1 | sort -u
+
+`redis-cli KEYS '*' | cut -d ':' -f 1 | sort -u`
+
+Watch current live commands. Use with care when on production. Cancel with Ctrl-C.
+
+`monitor`
+
+List all connections.
+
+`CLIENT LIST`
