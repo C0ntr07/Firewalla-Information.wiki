@@ -5,8 +5,8 @@ You can foolishly change the random password to anything you want. The password 
 
 Using `sed` and regex the password can be changed with:
 
-`sudo sed -i 's/\"password\"\: \".*\"\,/\"password\"\: \"NEWPASSWORD\"\,/g' /home/pi/.firewalla/.sshpasswd`
-`sudo sed -i 's/\"password\"\: \".*\"\,/\"password\"\: \"NEWPASSWORD\"\,/g' /media/home-rw/overlay/pi/.firewalla/.sshpasswd`
+```sudo sed -i 's/\"password\"\: \".*\"\,/\"password\"\: \"NEWPASSWORD\"\,/g' /home/pi/.firewalla/.sshpasswd
+sudo sed -i 's/\"password\"\: \".*\"\,/\"password\"\: \"NEWPASSWORD\"\,/g' /media/home-rw/overlay/pi/.firewalla/.sshpasswd```
 
 For example:
 ```
