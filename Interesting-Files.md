@@ -38,7 +38,7 @@
 
 ## Redis
 
-A good reference sheet can be found [here](http://lzone.de/cheat-sheet/Redis) and [here.](https://gist.github.com/C0ntr07/cd679143ebd63de397c23b7407190702)
+A good reference sheet can be found [here, ](https://cheatography.com/tasjaevan/cheat-sheets/redis/)[here,](http://lzone.de/cheat-sheet/Redis) and [here.](https://gist.github.com/C0ntr07/cd679143ebd63de397c23b7407190702)
 
 List all keys
 
