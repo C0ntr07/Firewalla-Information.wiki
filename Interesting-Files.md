@@ -8,7 +8,8 @@
 `
 ### Location of the ssh password
 `
-./.firewalla/.sshpasswd
+/home/pi/.firewalla/.sshpasswd
+/media/home-rw/overlay/pi/.firewalla/.sshpasswd 
 `
 ### Contains the code to change the ssh password
 `./firewalla/net2/SysManager.js`
@@ -33,3 +34,9 @@
   }
 
 ```
+
+
+Redis
+
+List all keys
+redis-cli KEYS '*' | cut -d ':' -f 1 | sort -u
