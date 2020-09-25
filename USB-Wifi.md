@@ -9,7 +9,7 @@ A free USB port in the front, a little bit of Linux magic and et viola. A Firewa
 ```
 sudo apt install wireless-tools
 sudo apt install hostapd
-sudo echo -e  'interface=wlan0\ndriver=nl80211\nssid=Firewalla Gold WiFi\nhw_mode=g\nchannel=1\nmacaddr_acl=0\nauth_algs=1\nignore_broadcast_ssid=0\nwpa=3\nwpa_passphrase=XXXXXXXXXXX\nwpa_key_mgmt=WPA-PSK\nwpa_pairwise=TKIP\nrsn_pairwise=CCMP' | sudo tee /etc/hostapd/hostapd.conf
+sudo echo -e  'interface=wlan0\ndriver=nl80211\nssid=Firewalla Gold WiFi\nhw_mode=g\nchannel=1\nmacaddr_acl=0\nauth_algs=1\nignore_broadcast_ssid=0\nwpa=2\nwpa_passphrase=XXXXXXXXXXX\nwpa_key_mgmt=WPA-PSK\nwpa_pairwise=TKIP\nrsn_pairwise=CCMP' | sudo tee /etc/hostapd/hostapd.conf
 sudo sed -i 's/\#DAEMON_CONF\=\"/DAEMON_CONF\=\"\/etc\/hostapd\/hostapd\.conf/' "/etc/default/hostapd"
 sudo systemctl unmask hostapd
 sudo systemctl enable hostapd
