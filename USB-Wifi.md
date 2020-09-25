@@ -6,7 +6,15 @@ A free USB port in the front, a little bit of Linux magic and et viola. A Firewa
 
 ![](https://help.firewalla.com/hc/user_images/KRtYeZggI_ws8aJko9Z9wQ.png)
 
-I am not going to post here all the (easy) details as I don't want people to break their toys. I will add the details to a Firewalla Gold repository on Github.  That way those who know enough to fix their own mistakes will know how to find my work. Also, at this time, a reboot breaks all this due to the automatic deletion of user changes.
+
+`sudo apt install wireless-tools`
+`sudo apt install hostapd`
+`sudo echo -e  'interface=wlan0\ndriver=nl80211\nssid=Firewalla Gold WiFi\nhw_mode=g\nchannel=1\nmacaddr_acl=0\nauth_algs=1\nignore_broadcast_ssid=0\nwpa=3\nwpa_passphrase=XXXXXXXXXXX\nwpa_key_mgmt=WPA-PSK\nwpa_pairwise=TKIP\nrsn_pairwise=CCMP' | sudo tee /etc/hostapd/hostapd.conf`
+`sudo sed -i 's/\#DAEMON_CONF\=\"/DAEMON_CONF\=\"\/etc\/hostapd\/hostapd\.conf/' "/etc/default/hostapd"`
+`sudo systemctl unmask hostapd`
+`sudo systemctl enable hostapd`
+`sudo service hostapd start`
+`sudo brctl addif br0 wlan0`
 
 My current challenge is how to add the wireless adapter as another network. Maybe someone from Firewalla Engineering can give me a pointer, hint, or clue (please).
 
