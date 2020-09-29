@@ -12,3 +12,5 @@ Topics
 * Adding a 512GB SSD
 * Dual Band Wireless 802.11 b a g n ac and Bluetooth 4.2
 * Accessing the Gold from the Internet (Dangerous)
+
+The firewalla Github repository is [here](https://github.com/firewalla/firewalla).
