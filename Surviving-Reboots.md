@@ -4,14 +4,17 @@ You can add some scripts to Gold so that it can be automatically executed when F
 
 These scripts can be placed under this folder: (create this folder if not exists)
 
+```
 /home/pi/.firewalla/config/post_main.d/
 Any files ending with ".sh" will be executed. For example: 
 
+```
 /home/pi/.firewalla/config/post_main.d/hello.sh
 Note: please make sure your scripts can be executed multiple times at unscheduled time because it will be called every time Firewalla service restarts.
 
 Examples: Install package "iftop"
 
+```
 sudo apt-get update
 sudo apt-get install iftop -y
  
