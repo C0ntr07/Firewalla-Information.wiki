@@ -6,10 +6,14 @@ These scripts can be placed under this folder: (create this folder if not exists
 
 ```
 /home/pi/.firewalla/config/post_main.d/
+
+
 Any files ending with ".sh" will be executed. For example: 
 
 ```
 /home/pi/.firewalla/config/post_main.d/hello.sh
+
+
 Note: please make sure your scripts can be executed multiple times at unscheduled time because it will be called every time Firewalla service restarts.
 
 Examples: Install package "iftop"
@@ -23,7 +27,10 @@ Customized Cronjobs
 
 To create scheduled jobs, you may add your own cronjob by putting cronjob expression in this file. It will be incorporated to the system crontab when Firewalla service restarts.
 
+```
 /home/pi/.firewalla/config/user_crontab
+
+
 Example:
 
 ```
