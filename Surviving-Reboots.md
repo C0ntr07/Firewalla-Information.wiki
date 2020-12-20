@@ -8,7 +8,7 @@ These scripts can be placed under this folder: (create this folder if not exists
 /home/pi/.firewalla/config/post_main.d/
 
 
-Any files ending with ".sh" will be executed. For example: 
+* Any files ending with ".sh" will be executed. For example: 
 
 ```
 /home/pi/.firewalla/config/post_main.d/hello.sh
@@ -18,10 +18,10 @@ Note: please make sure your scripts can be executed multiple times at unschedule
 
 Examples: Install package "iftop"
 
+
 ```
 sudo apt-get update
 sudo apt-get install iftop -y
- 
 
 Customized Cronjobs
 
@@ -32,6 +32,7 @@ To create scheduled jobs, you may add your own cronjob by putting cronjob expres
 
 
 Example:
+
 
 ```
 pi@firewalla:~ (Firewalla) $ cat ~/.firewalla/config/user_crontab
