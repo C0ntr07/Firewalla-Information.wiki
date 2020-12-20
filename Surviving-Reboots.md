@@ -29,4 +29,5 @@ Example:
 ```
 pi@firewalla:~ (Firewalla) $ cat ~/.firewalla/config/user_crontab
 * * * * * /bin/bash -c "date" &> /tmp/date.log
+
 You can verify if it's incorporated by running "crontab -l"
