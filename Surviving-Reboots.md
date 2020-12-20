@@ -23,6 +23,6 @@ To create scheduled jobs, you may add your own cronjob by putting cronjob expres
 /home/pi/.firewalla/config/user_crontab
 Example:
 
-pi@firewalla:~ (Firewalla) $ cat ~/.firewalla/config/user_crontab
+`pi@firewalla:~ (Firewalla) $ cat ~/.firewalla/config/user_crontab
 * * * * * /bin/bash -c "date" &> /tmp/date.log
-You can verify if it's incorporated by running "crontab -l"
+You can verify if it's incorporated by running "crontab -l"`
