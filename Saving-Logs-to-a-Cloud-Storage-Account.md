@@ -111,7 +111,7 @@ Use auto config?
 N
 
 Enter the link into a browser; Log in and authorize rclone for access
-https://accounts.google.com/o/oauth2/auth?access_type=offline&client_id=711275136497-8p10gmi3idi8sokr6i03g9rs86b0tdur.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=aUwIf-jVeq8fFd7FjN2m1A
+https://accounts.google.com/o/oauth2/auth?access_type=offline&client_id=711275136497-8p10i3idi8sokr6i03g9rs86b0tdur.apps.googleusercontent.com&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&response_type=code&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&state=aUwIf-jVeq8fFd7FjN2m1A
 Follow the prompts on the screen.
 
 Enter the verification code (not this one)
